@@ -1,7 +1,7 @@
 ---
 title: "AR Navigation System for UWUExpo 2025"
 description: "Location-based and marker-based AR navigation for a university exhibition, built with Niantic VPS, Unity and ar.js."
-date: "January 01 2025"
+date: "September 06 2025"
 ---
 # AR Navigation System for UWUExpo 2025
 
