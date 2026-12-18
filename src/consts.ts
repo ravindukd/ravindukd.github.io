@@ -11,7 +11,7 @@ export const SITE: Site = {
 
 export const HOME: Metadata = {
   TITLE: "Home",
-  DESCRIPTION: "Welcome to my personal website! I am a software engineer and a computer science student.",
+  DESCRIPTION: "I build apps for people, and tools for the agents working beside them. Developer at Axoten, Sri Lanka.",
 };
 
 export const BLOG: Metadata = {
@@ -32,7 +32,7 @@ export const PROJECTS: Metadata = {
 export const SOCIALS: Socials = [
   { 
     NAME: "twitter-x",
-    HREF: "https://twitter.com/ravindukd",
+    HREF: "https://x.com/ravindukd",
   },
   { 
     NAME: "github",
