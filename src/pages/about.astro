@@ -1,0 +1,79 @@
+---
+import PageLayout from "@layouts/PageLayout.astro";
+import Container from "@components/Container.astro";
+import Link from "@components/Link.astro";
+import { ABOUT } from "@consts";
+---
+
+<PageLayout title={ABOUT.TITLE} description={ABOUT.DESCRIPTION}>
+  <Container>
+    <div class="space-y-10">
+      <div class="animate font-semibold text-black dark:text-white">
+        About
+      </div>
+
+      <section class="animate space-y-4">
+        <h5 class="font-semibold text-black dark:text-white">Leadership and community</h5>
+        <ul class="list-disc pl-5 space-y-2">
+          <li>
+            Former Chairperson, and earlier Vice Chairperson, of the IEEE Computer Society at Uva Wellassa University.
+            Helped run the ByteBash tech meetups, including two in one month with the Rotaract Club and Axoten.
+          </li>
+          <li>
+            Co-Director of Public Relations and Digital Service, Rotaract Club of Uva Wellassa University, 2024/25.
+          </li>
+          <li>
+            Team lead for the Rotaract Club website, built with Laravel, Next.js and Filament.
+          </li>
+          <li>
+            University Ambassador and Project Chair for IEEEXtreme 18.0 at Uva Wellassa University.
+          </li>
+          <li>
+            Speaker and organiser at the Hello World GitHub Essentials workshop, and co-host of a Git, GitHub and Azure
+            fundamentals session.
+          </li>
+        </ul>
+      </section>
+
+      <section class="animate space-y-4">
+        <h5 class="font-semibold text-black dark:text-white">Awards</h5>
+        <ul class="list-disc pl-5 space-y-2">
+          <li>First runner-up and Best Ideamart Technology Usage Award, Dialog App Challenge 2019, with a USSD quiz app built in PHP and MySQL.</li>
+          <li>Quarter-finals, third place, UWU Robot Battles 2.0, with the robot Metal Militia G-SN4L.</li>
+          <li>First place in the Microsoft Student Champ quiz, winning 100 Azure credits.</li>
+          <li>Volunteering award at the IMPETUS 2023 magazine launch.</li>
+        </ul>
+        <figure class="space-y-2">
+          <img
+            src="/img/metal-militia.jpg"
+            alt="The Metal Militia battle robot held up in front of the Uva Wellassa University exhibition grounds"
+            class="rounded-lg w-full max-w-xs"
+            loading="lazy"
+            width="480"
+            height="853"
+          />
+          <figcaption class="text-sm opacity-75">Metal Militia at UWU Robot Battles.</figcaption>
+        </figure>
+      </section>
+
+      <section class="animate space-y-4">
+        <h5 class="font-semibold text-black dark:text-white">Certifications</h5>
+        <ul class="list-disc pl-5 space-y-2">
+          <li>GitHub Foundations</li>
+          <li>Docker Foundations Professional Certificate</li>
+          <li>Vector Databases Professional Certificate, Weaviate</li>
+          <li>Rust Essential Training, LinkedIn Learning</li>
+        </ul>
+      </section>
+
+      <section class="animate space-y-4">
+        <h5 class="font-semibold text-black dark:text-white">Writing</h5>
+        <p>
+          I write about what I build and what I learn on
+          <Link href="https://medium.com/ravindu-kavishka" external>Medium</Link>
+          and in the <Link href="/blog">blog</Link>.
+        </p>
+      </section>
+    </div>
+  </Container>
+</PageLayout>
